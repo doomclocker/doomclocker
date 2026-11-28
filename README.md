@@ -4,5 +4,5 @@
 <p align="center"> $\color{#682E41}{\text{"If I open wide, one of us may get lost inside. ."}}$ </p>
 <p align="center"><img width="100" height="auto" alt="Teapot_Hat_Mesh__fliter--warm-sea__channel--all__mode--color" src="https://github.com/user-attachments/assets/8945e1b5-b372-49d2-b629-c8bc3611429a" />
 
-<p align="center"> $\color{#2C78BB}{\text{^3^}}$ </p>
+<p align="center"> $\color{#2C78BB}{\text{♡}}$ </p>
 <p align="center"><img width="100" height="auto" alt="Ban_hammer__fliter--warm-sea__channel--all__mode--color" src="https://github.com/user-attachments/assets/6dd0c6d2-864a-4916-a307-44e3f2e61994" />
