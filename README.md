@@ -5,4 +5,4 @@
 <p align="center"><a href="https://doomclock.atabook.org"><img width="100" height="auto" alt="Teapot_Hat_Mesh__fliter--warm-sea__channel--all__mode--color" src="https://github.com/user-attachments/assets/b5102d01-b0e5-4af2-ae87-3e9f896e1862" />
 
 <p align="center"> $\color{#2C78BB}{\text{♡}}$ </p>
-<p align="center"><a href="https://nullbyvoid.straw.page"><img width="100" height="auto" alt="Ban_hammer__fliter--warm-sea__channel--all__mode--color" src="https://github.com/user-attachments/assets/6dd0c6d2-864a-4916-a307-44e3f2e61994" />
+<p align="center"><a href="https://doomclocker.straw.page/"><img width="100" height="auto" alt="Ban_hammer__fliter--warm-sea__channel--all__mode--color" src="https://github.com/user-attachments/assets/6dd0c6d2-864a-4916-a307-44e3f2e61994" />
